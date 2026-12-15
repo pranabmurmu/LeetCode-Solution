@@ -221,6 +221,7 @@
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1872-stone-game-viii](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1872-stone-game-viii) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [1992-find-all-groups-of-farmland](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -388,6 +389,7 @@
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/0301-remove-invalid-parentheses) |
 | [1096-brace-expansion-ii](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1096-brace-expansion-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -416,6 +418,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/0240-search-a-2d-matrix-ii) |
 | [0835-image-overlap](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/0835-image-overlap) |
 | [1301-number-of-paths-with-max-score](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1301-number-of-paths-with-max-score) |
+| [1992-find-all-groups-of-farmland](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -444,6 +447,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/2685-count-the-number-of-complete-components) |
