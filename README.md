@@ -142,6 +142,7 @@
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/0050-powx-n) |
+| [0319-bulb-switcher](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/0319-bulb-switcher) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/0628-maximum-product-of-three-numbers) |
@@ -472,6 +473,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/pranabmurmu/LeetCode-Solution/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
